@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Football Booking System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="#home">🏠 Home</a>
+    <a href="#address">📍 Address</a>
+    <a href="#instructions">📖 Instructions</a>
+    <a href="#contact">📞 Contact</a>
+</nav>
+
+<!-- HOME (ONLY BOOKINGS) -->
+<section id="home" class="container">
+    <h1>⚽ Bookings</h1>
+
+    <form id="bookingForm">
+
+        <input type="text" id="name" placeholder="Your Name">
+
+        <select id="club">
+            <option value="">Select Club</option>
+            <option value="Liver Club">Liver Club</option>
+            <option value="Alayat Club">Alayat Club</option>
+        </select>
+
+        <select id="day">
+            <option value="">Select Day</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+        </select>
+
+        <select id="time">
+            <option value="">Select Time</option>
+            <option>5 - 6 PM</option>
+            <option>6 - 7 PM</option>
+            <option>7 - 8 PM</option>
+            <option>8 - 9 PM</option>
+            <option>9 - 10 PM</option>
+            <option>10 - 11 PM</option>
+            <option>11 - 12 AM</option>
+            <option>12 - 1 AM</option>
+            <option>1 - 2 AM</option>
+        </select>
+
+        <button type="submit">Book Now</button>
+    </form>
+
+    <ul id="bookingList"></ul>
+</section>
+
+<!-- ADDRESS ONLY -->
+<section id="address" class="container">
+    <h2>📍 Address</h2>
+    <p>Giza - Al Ayat - Ard El Amir</p>
+</section>
+
+<!-- INSTRUCTIONS ONLY -->
+<section id="instructions" class="container">
+    <h2>📖 Instructions</h2>
+
+    <p>1. Arrive before your booking time.</p>
+    <p>2. Late arrivals may lose reservation time.</p>
+    <p>3. Deposit must be paid before confirmation.</p>
+</section>
+
+<!-- CONTACT ONLY -->
+<section id="contact" class="container">
+    <h2>📞 Contact Numbers</h2>
+
+    <p>WhatsApp: 01553894718</p>
+    <p>Call: 01125218006</p>
+    <p>Deposit: 01011678385</p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
